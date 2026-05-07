@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>VantageDigital | We Build Digital Brands That Dominate Online</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#ebd1ff",
+                        "primary": "#353250",
+                        "on-primary-fixed": "#0f0069",
+                        "on-secondary-fixed-variant": "#004e5a",
+                        "error": "#ba1a1a",
+                        "surface": "#faf8ff",
+                        "on-surface": "#131b2e",
+                        "surface-container-highest": "#dae2fd",
+                        "on-surface-variant": "#464555",
+                        "secondary-fixed": "#a2eeff",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "on-background": "#131b2e",
+                        "inverse-on-surface": "#eef0ff",
+                        "inverse-surface": "#283044",
+                        "outline-variant": "#c7c4d8",
+                        "on-tertiary-fixed-variant": "#62259b",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "on-tertiary-fixed": "#2c0051",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#7d42b6",
+                        "on-primary-container": "#dad7ff",
+                        "primary-container": "#353250",
+                        "inverse-primary": "#c3c0ff",
+                        "on-error": "#ffffff",
+                        "outline": "#777587",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#eaedff",
+                        "background": "#faf8ff",
+                        "surface-container-low": "#f2f3ff",
+                        "primary-fixed": "#e2dfff",
+                        "surface-tint": "#4d44e3",
+                        "secondary-container": "#3fe1fd",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ddb8ff",
+                        "surface-bright": "#faf8ff",
+                        "on-secondary-fixed": "#001f25",
+                        "surface-dim": "#d2d9f4",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#00616f",
+                        "surface-container-high": "#e2e7ff",
+                        "tertiary": "#63279c",
+                        "secondary-fixed-dim": "#2fd9f4",
+                        "secondary": "#006877",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#f0dbff",
+                        "surface-variant": "#dae2fd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "lg": "48px",
+                        "base": "8px",
+                        "xl": "80px",
+                        "margin": "32px",
+                        "sm": "12px",
+                        "xs": "4px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-xl": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                        "label-md": ["12px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-container/30">
+    <!-- TopNavBar -->
+    <nav
+        class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md border-b border-white/20 shadow-[0_20px_40px_rgba(79,70,229,0.06)] h-20">
+        <div class="flex justify-between items-center max-w-7xl mx-auto px-margin h-full">
+            <a class="font-headline-md text-headline-md font-extrabold text-primary tracking-tight"
+                href="#">VantageDigital</a>
+            <div class="hidden md:flex items-center gap-lg">
+                <a class="font-body-md text-body-md font-semibold text-primary border-b-2 border-primary pb-1"
+                    href="#solutions">Solutions</a>
+                <a class="font-body-md text-body-md font-semibold text-on-surface-variant hover:text-primary transition-colors"
+                    href="#work">Work</a>
+                <a class="font-body-md text-body-md font-semibold text-on-surface-variant hover:text-primary transition-colors"
+                    href="#process">Process</a>
+                <a class="font-body-md text-body-md font-semibold text-on-surface-variant hover:text-primary transition-colors"
+                    href="#insights">Insights</a>
+            </div>
+            <button
+                class="bg-primary-container text-on-primary px-lg py-sm rounded-lg font-label-lg hover:opacity-80 transition-all duration-300 active:scale-95">
+                Start Project
+            </button>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <header class="relative pt-xl pb-xl overflow-hidden min-h-[921px] flex items-center">
+        <!-- Decorative Blurs -->
+        <div
+            class="absolute top-0 -left-20 w-[600px] h-[600px] bg-secondary-container/15 rounded-full blur-[120px] -z-10">
+        </div>
+        <div
+            class="absolute bottom-0 -right-20 w-[500px] h-[500px] bg-tertiary-container/10 rounded-full blur-[100px] -z-10">
+        </div>
+        <div class="max-w-7xl mx-auto px-margin grid lg:grid-cols-2 gap-xl items-center mt-20">
+            <div>
+                <span
+                    class="inline-block px-sm py-xs bg-primary/10 text-primary rounded-full font-label-md mb-md">TRANSFORMING
+                    DIGITAL PRESENCE</span>
+                <h1 class="font-headline-xl text-headline-xl text-on-surface mb-md">
+                    We Build Digital Brands That <span class="text-primary">Dominate</span> Online
+                </h1>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-lg max-w-xl">
+                    High-energy creative strategies and precision engineering for forward-thinking tech platforms and
+                    creative enterprises.
+                </p>
+                <div class="flex flex-wrap gap-md">
+                    <button
+                        class="bg-primary text-on-primary px-lg py-md rounded-lg font-label-lg shadow-lg hover:translate-y-[-2px] transition-all">Elevate
+                        Your Brand</button>
+                    <button
+                        class="glass-effect text-primary border border-primary px-lg py-md rounded-lg font-label-lg hover:bg-primary/5 transition-all">View
+                        Our Work</button>
+                </div>
+            </div>
+            <div class="relative group">
+                <div
+                    class="absolute -inset-4 bg-gradient-to-tr from-primary/10 to-secondary-container/20 rounded-xl blur-2xl group-hover:opacity-75 transition duration-1000">
+                </div>
+                <div class="relative grid grid-cols-2 gap-md">
+                    <!-- Floating UI Card 1 -->
+                    <div
+                        class="bg-white p-md rounded-xl shadow-[0_20px_40px_rgba(79,70,229,0.06)] translate-y-12 animate-pulse transition-transform hover:-translate-y-2">
+                        <div class="h-base w-1/2 bg-surface-container rounded-full mb-sm"></div>
+                        <div class="h-base w-full bg-surface-container-high rounded-full mb-lg"></div>
+                        <div class="flex justify-between items-end">
+                            <div class="h-xl w-xl bg-primary/10 rounded-lg flex items-center justify-center">
+                                <span class="material-symbols-outlined text-primary">trending_up</span>
+                            </div>
+                            <span class="text-primary font-bold text-headline-md">+142%</span>
+                        </div>
+                    </div>
+                    <!-- Floating UI Card 2 -->
+                    <div
+                        class="bg-white p-md rounded-xl shadow-[0_20px_40px_rgba(79,70,229,0.06)] hover:-translate-y-2 transition-transform">
+                        <div class="flex items-center gap-sm mb-md">
+                            <div class="w-lg h-lg rounded-full bg-secondary-container/20"></div>
+                            <div class="h-base w-1/2 bg-surface-container rounded-full"></div>
+                        </div>
+                        <div class="space-y-sm">
+                            <div class="h-xs w-full bg-surface-container-low rounded-full"></div>
+                            <div class="h-xs w-3/4 bg-surface-container-low rounded-full"></div>
+                        </div>
+                        <div class="mt-lg pt-md border-t border-surface-container flex gap-xs">
+                            <div class="w-sm h-sm rounded-full bg-primary"></div>
+                            <div class="w-sm h-sm rounded-full bg-secondary-container"></div>
+                            <div class="w-sm h-sm rounded-full bg-tertiary-container"></div>
+                        </div>
+                    </div>
+                    <!-- Main Featured Image -->
+                    <div class="col-span-2 mt-md">
+                        <img alt="Digital Interface" class="rounded-xl shadow-2xl w-full aspect-video object-cover"
+                            data-alt="A clean, minimalist high-tech dashboard interface displayed on a sleek laptop screen. The environment is a bright, airy designer's studio with soft morning light streaming through large windows. The dashboard features beautiful indigo and cyan data visualizations, including glowing line charts and geometric nodes. The overall atmosphere is professional, modern, and high-energy digitalism."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjOpaDO9SMsY0CrvFRDznNXh5trcXGMeP62ui47oIvHQ13GYkH_VdMpe90D72AdoWKOni5ob1I-tPu0vyV9KG79CspnLoq7MrMR1Tebt0IEKhqPSpi4cVXx2v9yltgu38YAhL3nSKv6lNIX5158Znbs2amBI-WS4cPayh35Lpb_lzjsZ0vWsqo8qoww7gdidobcZaoDP1MqYOvCwZNdkE8qxiw5TXnQet_tYfXruK75gJPrufAadoP3HC8zpcMTssa1JLqdp88Tmw" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Trust Section -->
+    <section class="py-xl bg-surface-container-lowest overflow-hidden">
+        <div class="max-w-7xl mx-auto px-margin">
+            <p class="text-center font-label-lg text-outline mb-lg uppercase tracking-widest">Trusted by Industry
+                Innovators</p>
+            <div
+                class="flex flex-wrap justify-center gap-xl items-center opacity-50 grayscale hover:grayscale-0 transition-all">
+                <span class="font-headline-md font-extrabold text-on-surface">TECHCORE</span>
+                <span class="font-headline-md font-extrabold text-on-surface">LUMINA</span>
+                <span class="font-headline-md font-extrabold text-on-surface">SKYGRID</span>
+                <span class="font-headline-md font-extrabold text-on-surface">NEXUS</span>
+                <span class="font-headline-md font-extrabold text-on-surface">AETHER</span>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-md mt-xl">
+                <div class="text-center">
+                    <h4 class="text-headline-lg font-extrabold text-primary">500+</h4>
+                    <p class="text-on-surface-variant font-label-md">Brands Launched</p>
+                </div>
+                <div class="text-center">
+                    <h4 class="text-headline-lg font-extrabold text-primary">98%</h4>
+                    <p class="text-on-surface-variant font-label-md">Client Retention</p>
+                </div>
+                <div class="text-center">
+                    <h4 class="text-headline-lg font-extrabold text-primary">12M+</h4>
+                    <p class="text-on-surface-variant font-label-md">Engagement Rate</p>
+                </div>
+                <div class="text-center">
+                    <h4 class="text-headline-lg font-extrabold text-primary">24/7</h4>
+                    <p class="text-on-surface-variant font-label-md">Digital Strategy</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Services Section -->
+    <section class="py-xl relative" id="solutions">
+        <div class="absolute top-1/2 left-0 w-64 h-64 bg-primary/5 rounded-full blur-[100px] pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-margin">
+            <div class="text-center mb-xl">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface mb-sm">Premium Digital Solutions</h2>
+                <p class="text-on-surface-variant max-w-2xl mx-auto">We combine technical excellence with artistic flair
+                    to create digital experiences that resonate and convert.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-md">
+                <!-- Service 1 -->
+                <div
+                    class="bg-white p-lg rounded-xl shadow-[0_20px_40px_rgba(79,70,229,0.06)] hover:shadow-[0_30px_60px_rgba(79,70,229,0.1)] transition-all group">
+                    <div
+                        class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-md group-hover:bg-primary group-hover:text-white transition-colors">
+                        <span class="material-symbols-outlined text-headline-md">search</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-sm">SEO Domination</h3>
+                    <p class="text-on-surface-variant mb-md">Data-driven search optimization strategies that put your
+                        brand at the summit of relevant search results.</p>
+                    <ul class="space-y-xs text-label-lg text-primary font-bold">
+                        <li class="flex items-center gap-xs"><span
+                                class="material-symbols-outlined text-[18px]">check_circle</span> Technical Audits</li>
+                        <li class="flex items-center gap-xs"><span
+                                class="material-symbols-outlined text-[18px]">check_circle</span> Content Strategy</li>
+                    </ul>
+                </div>
+                <!-- Service 2 -->
+                <div
+                    class="bg-white p-lg rounded-xl shadow-[0_20px_40px_rgba(79,70,229,0.06)] border-b-4 border-primary hover:shadow-[0_30px_60px_rgba(79,70,229,0.1)] transition-all group">
+                    <div
+                        class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-md group-hover:bg-primary group-hover:text-white transition-colors">
+                        <span class="material-symbols-outlined text-headline-md">hub</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Social Engineering</h3>
+                    <p class="text-on-surface-variant mb-md">Crafting narrative-driven social campaigns that turn
+                        followers into advocates and casual clicks into loyal customers.</p>
+                    <ul class="space-y-xs text-label-lg text-primary font-bold">
+                        <li class="flex items-center gap-xs"><span
+                                class="material-symbols-outlined text-[18px]">check_circle</span> Creator Partnerships
+                        </li>
+                        <li class="flex items-center gap-xs"><span
+                                class="material-symbols-outlined text-[18px]">check_circle</span> Community Growth</li>
+                    </ul>
+                </div>
+                <!-- Service 3 -->
+                <div
+                    class="bg-white p-lg rounded-xl shadow-[0_20px_40px_rgba(79,70,229,0.06)] hover:shadow-[0_30px_60px_rgba(79,70,229,0.1)] transition-all group">
+                    <div
+                        class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-md group-hover:bg-primary group-hover:text-white transition-colors">
+                        <span class="material-symbols-outlined text-headline-md">devices</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Web Experience</h3>
+                    <p class="text-on-surface-variant mb-md">Bespoke digital architecture designed for high performance,
+                        intuitive navigation, and seamless mobile engagement.</p>
+                    <ul class="space-y-xs text-label-lg text-primary font-bold">
+                        <li class="flex items-center gap-xs"><span
+                                class="material-symbols-outlined text-[18px]">check_circle</span> UX Architecture</li>
+                        <li class="flex items-center gap-xs"><span
+                                class="material-symbols-outlined text-[18px]">check_circle</span> Interactive Design
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section class="py-xl bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-margin grid md:grid-cols-2 gap-xl items-center">
+            <div class="order-2 md:order-1 relative">
+                <img alt="Agency Team" class="rounded-xl shadow-xl w-full h-[500px] object-cover"
+                    data-alt="A diverse team of focused creative professionals collaborating in a bright, modern glass-walled office. The space is flooded with natural light and features minimalist decor, white furniture, and lush green indoor plants. The team is gathered around a large white table discussing digital strategy. The color palette is dominated by airy whites, light greys, and vibrant indigo accents."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQvoWSGL-Ot72dQ328ulh8eXOOIzMhT7f-qXMx8V3qKYckBsDULt1yu8sdQPmxQToRbqao8-LOPa9v9KHcaMyBBq-C5TFPxSz0BLn_WYkEZq3ilciWnH125uIxvGJvPDVZDA80rMAJF6O4ep75MzzIrSLrRGoARS8Run3pb_941CAz1rPhJuSekN_gZ-zjc8hRVjwEn0tmM9Tu7vUEJHEUbVfanEhHd3pBhbo5XP-l_OdUWAMxpFQsjpd_kclgsG6CDWPsAHtDpsY" />
+                <div
+                    class="absolute -bottom-md -right-md glass-effect p-md rounded-xl shadow-lg border border-white max-w-[200px]">
+                    <p class="font-label-lg text-primary mb-xs">FOUNDED 2018</p>
+                    <p class="text-on-surface-variant text-label-md">Redefining the standards of digital excellence
+                        through human-centric design.</p>
+                </div>
+            </div>
+            <div class="order-1 md:order-2">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface mb-md">More Than Just An Agency. We Are
+                    Your Digital Partners.</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-md">
+                    At VantageDigital, we believe that every brand has a unique pulse. Our mission is to amplify that
+                    pulse across the digital landscape using a blend of cutting-edge technology and authentic
+                    storytelling.
+                </p>
+                <p class="font-body-md text-on-surface-variant mb-lg">
+                    Our team of specialists doesn't just work for you; they work with you to understand your core
+                    values, your market challenges, and your ultimate vision for success.
+                </p>
+                <div class="space-y-md">
+                    <div class="flex items-start gap-md">
+                        <div
+                            class="w-lg h-lg bg-secondary-container/20 rounded-full flex items-center justify-center flex-shrink-0">
+                            <span class="material-symbols-outlined text-secondary font-bold">verified</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-on-surface">Data-First Methodology</h4>
+                            <p class="text-label-lg text-on-surface-variant">Decisions backed by rigorous analysis and
+                                market intelligence.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-md">
+                        <div
+                            class="w-lg h-lg bg-secondary-container/20 rounded-full flex items-center justify-center flex-shrink-0">
+                            <span class="material-symbols-outlined text-secondary font-bold">bolt</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-on-surface">Rapid Execution</h4>
+                            <p class="text-label-lg text-on-surface-variant">Agile workflows that ensure your brand
+                                stays ahead of the curve.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Process Section -->
+    <section class="py-xl bg-white" id="process">
+        <div class="max-w-7xl mx-auto px-margin">
+            <div class="text-center mb-xl">
+                <span class="text-primary font-bold tracking-widest uppercase text-label-md">How We Work</span>
+                <h2 class="font-headline-lg text-headline-lg text-on-surface mt-base">The Vantage Blueprint</h2>
+            </div>
+            <div class="grid md:grid-cols-4 gap-md relative">
+                <!-- Connection Line -->
+                <div class="hidden md:block absolute top-12 left-0 w-full h-[2px] bg-surface-container -z-10"></div>
+                <!-- Step 1 -->
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 bg-white border-2 border-primary rounded-full flex items-center justify-center mx-auto mb-md group-hover:bg-primary transition-all duration-300">
+                        <span class="text-headline-md font-bold text-primary group-hover:text-white">01</span>
+                    </div>
+                    <h3 class="font-bold text-on-surface mb-xs">Research</h3>
+                    <p class="text-label-lg text-on-surface-variant px-sm">Deep diving into your industry and audience
+                        psychology.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 bg-white border-2 border-primary rounded-full flex items-center justify-center mx-auto mb-md group-hover:bg-primary transition-all duration-300">
+                        <span class="text-headline-md font-bold text-primary group-hover:text-white">02</span>
+                    </div>
+                    <h3 class="font-bold text-on-surface mb-xs">Strategy</h3>
+                    <p class="text-label-lg text-on-surface-variant px-sm">Architecting a bespoke path to market
+                        dominance.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 bg-white border-2 border-primary rounded-full flex items-center justify-center mx-auto mb-md group-hover:bg-primary transition-all duration-300">
+                        <span class="text-headline-md font-bold text-primary group-hover:text-white">03</span>
+                    </div>
+                    <h3 class="font-bold text-on-surface mb-xs">Execution</h3>
+                    <p class="text-label-lg text-on-surface-variant px-sm">Deploying high-impact creative and technical
+                        assets.</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 bg-white border-2 border-primary rounded-full flex items-center justify-center mx-auto mb-md group-hover:bg-primary transition-all duration-300">
+                        <span class="text-headline-md font-bold text-primary group-hover:text-white">04</span>
+                    </div>
+                    <h3 class="font-bold text-on-surface mb-xs">Growth</h3>
+                    <p class="text-label-lg text-on-surface-variant px-sm">Iterating and scaling based on real-world
+                        performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Portfolio Section -->
+    <section class="py-xl bg-surface" id="work">
+        <div class="max-w-7xl mx-auto px-margin">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-xl gap-md">
+                <div class="max-w-xl">
+                    <h2 class="font-headline-lg text-headline-lg text-on-surface mb-sm">Case Studies</h2>
+                    <p class="text-on-surface-variant">Explore how we've helped visionary brands scale their impact and
+                        reach new digital heights.</p>
+                </div>
+                <button class="text-primary font-bold flex items-center gap-xs hover:gap-md transition-all">View All
+                    Projects <span class="material-symbols-outlined">arrow_forward</span></button>
+            </div>
+            <div class="grid md:grid-cols-2 gap-lg">
+                <!-- Case Study 1 -->
+                <div class="group cursor-pointer">
+                    <div class="overflow-hidden rounded-xl mb-md">
+                        <img alt="Project Alpha"
+                            class="w-full h-[400px] object-cover group-hover:scale-105 transition-transform duration-700"
+                            data-alt="A sophisticated web design project showcase for a high-end fashion brand. The mockup is displayed on a clean tablet device against a soft lavender and white studio background. The website features bold serif typography and high-fashion photography. The lighting is soft and directional, emphasizing the premium quality of the digital interface. The aesthetic is clean, airy, and luxurious."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO2UJSpDpjl5ZvSpx1EeeL6o83zg5myfX4IhOBkg4bIjBOGiTVh7OAlo2pmnpdfHKiy-LPVCE2auWqW08SxEhD-W8ctAe5QyPcnQgLV88CWZ7zAQ34z4J7r-ATAWg_E04I0t9jSXRQKGUB06a6hX53438x1gTOB3NTLcheH7Z73v6Zr9r0yrq1IjAmqS4wB1QagLwAAzzHtBL6GDteWowOyHgqjJlIzC2YGUBmaBld_T65Xcf_Sbe_BM3PMh8R_8W-9zT-74LxxnQ" />
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="text-label-md text-primary font-bold tracking-widest uppercase">Fintech
+                                Ecosystem</span>
+                            <h3 class="font-headline-md text-headline-md text-on-surface mt-xs">Lumina Finance Rebrand
+                            </h3>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-headline-md font-bold text-on-surface">+320%</p>
+                            <p class="text-label-md text-on-surface-variant">User Acquisition</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Case Study 2 -->
+                <div class="group cursor-pointer">
+                    <div class="overflow-hidden rounded-xl mb-md">
+                        <img alt="Project Beta"
+                            class="w-full h-[400px] object-cover group-hover:scale-105 transition-transform duration-700"
+                            data-alt="An expansive digital marketing campaign presentation showing multiple screens and mobile devices. The visual style is highly modern with neon cyan and deep indigo accents. The setting is a bright, airy architectural office with large windows. Each screen displays vibrant analytics and social media content. The overall mood is high-performance, professional, and forward-thinking."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2u0D0mgWQvongVZClMmraPuSMq5ZVklcz0A_tBtnLqcYT0sqQP0DOWxYeUoKKx2GvptoUBd1zXwQl9XVjHLbFRRl7AMKXlvygwA_B48wtQvXbLJyTevx84ZBVAytz81_5m8_h5rGD3D2Z10oS9TnbadTWl17QACP1DTGbYJ_yTIrfc6d-42vdicwnQMtHgvdRGaac8WXJNyGeFNF7slvr8VHez6IEMkYeKbHxdgf328gAB40zG7Ws46ks8XgM3DcMHU6fQ9z4EmM" />
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="text-label-md text-primary font-bold tracking-widest uppercase">SaaS
+                                Growth</span>
+                            <h3 class="font-headline-md text-headline-md text-on-surface mt-xs">SkyGrid Platform Launch
+                            </h3>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-headline-md font-bold text-on-surface">1.2M</p>
+                            <p class="text-label-md text-on-surface-variant">Active Monthly Users</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials Section -->
+    <section class="py-xl relative overflow-hidden bg-white">
+        <div class="absolute -top-20 -right-20 w-96 h-96 bg-primary/5 rounded-full blur-[100px]"></div>
+        <div class="max-w-7xl mx-auto px-margin">
+            <h2 class="font-headline-lg text-headline-lg text-on-surface text-center mb-xl">Voice of Our Partners</h2>
+            <div class="grid md:grid-cols-3 gap-md">
+                <!-- Testimonial 1 -->
+                <div
+                    class="glass-effect p-lg rounded-xl shadow-[0_20px_40px_rgba(79,70,229,0.06)] border border-surface-container transition-transform hover:-translate-y-2">
+                    <div class="flex text-secondary mb-md">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                    <p class="font-body-md text-on-surface-variant mb-lg italic">"Working with VantageDigital felt like
+                        adding an entire department of genius strategists to our team. Our ROI quadrupled in six
+                        months."</p>
+                    <div class="flex items-center gap-md">
+                        <div class="w-12 h-12 rounded-full bg-surface-container"></div>
+                        <div>
+                            <h4 class="font-bold text-on-surface">Sarah Jenkins</h4>
+                            <p class="text-label-md text-primary">CEO, TechCore</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div
+                    class="glass-effect p-lg rounded-xl shadow-[0_20px_40px_rgba(79,70,229,0.06)] border border-primary/20 transition-transform hover:-translate-y-2 scale-105 z-10 bg-white/90">
+                    <div class="flex text-secondary mb-md">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                    <p class="font-body-md text-on-surface-variant mb-lg italic">"Their ability to translate complex
+                        technical concepts into a visual narrative that resonates with users is unparalleled. The
+                        rebrand was flawless."</p>
+                    <div class="flex items-center gap-md">
+                        <div class="w-12 h-12 rounded-full bg-surface-container"></div>
+                        <div>
+                            <h4 class="font-bold text-on-surface">Marcus Thorne</h4>
+                            <p class="text-label-md text-primary">Product Lead, Nexa</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div
+                    class="glass-effect p-lg rounded-xl shadow-[0_20px_40px_rgba(79,70,229,0.06)] border border-surface-container transition-transform hover:-translate-y-2">
+                    <div class="flex text-secondary mb-md">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                    <p class="font-body-md text-on-surface-variant mb-lg italic">"The process was transparent,
+                        high-energy, and delivered exactly what was promised. Our social engagement has never been
+                        higher."</p>
+                    <div class="flex items-center gap-md">
+                        <div class="w-12 h-12 rounded-full bg-surface-container"></div>
+                        <div>
+                            <h4 class="font-bold text-on-surface">Elena Rodriguez</h4>
+                            <p class="text-label-md text-primary">Marketing Director, Aether</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Blog Section -->
+    <section class="py-xl bg-surface-container-low" id="insights">
+        <div class="max-w-7xl mx-auto px-margin">
+            <div class="flex justify-between items-end mb-xl">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface">Digital Insights</h2>
+                <button class="text-primary font-bold text-label-lg underline underline-offset-4">Explore Blog</button>
+            </div>
+            <div class="grid md:grid-cols-3 gap-md">
+                <!-- Blog Post 1 -->
+                <article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all">
+                    <img alt="Blog Post" class="w-full h-48 object-cover"
+                        data-alt="A close-up shot of high-tech digital hardware with glowing purple and blue LED lights. The background is a clean, white-themed laboratory environment. The image feels sharp, professional, and technologically advanced, fitting a modern digital agency's blog post about future trends."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoyi_EefpLPMpIAKFZhujzRYD4fqHL9FCuq7B2YEtPfACMVno89_6Yc1oXiviQX0XX_qq9YDS79mPAmkmqIVVTnAK8VPXeTh8USMcSkEOphNVIqcswX-sS8lNE6ikPhCoSerpO3U02LGhIBpxts1AFti9zag6gVvNAzrc2DVl4bC1l6prm1xiwDT7K8rORmjIrpqefTPXg4fFBwlSOOwM3mIHCEW10wzvM1naWQ78qzyucLGo8W0muLdv7IY29TJTbapcU4kvBYbc" />
+                    <div class="p-lg">
+                        <time class="text-label-md text-on-surface-variant">March 12, 2024</time>
+                        <h3
+                            class="font-bold text-headline-md text-on-surface mt-xs mb-sm hover:text-primary cursor-pointer transition-colors">
+                            The Future of AI in Consumer Marketing</h3>
+                        <p class="text-label-lg text-on-surface-variant line-clamp-2">Exploring how generative AI is
+                            shifting the landscape of personalized content at scale.</p>
+                    </div>
+                </article>
+                <!-- Blog Post 2 -->
+                <article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all">
+                    <img alt="Blog Post" class="w-full h-48 object-cover"
+                        data-alt="A high-angle view of a minimalist white desk featuring a sleek laptop, a cup of coffee, and a clean notebook. The workspace is bright and airy, with soft shadows creating a sense of depth. The lighting is natural and high-key. This image represents the clarity and focus needed for effective brand development strategies."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4x6C2kzr8RdGf9bBjlN2ZJQ3gNaimoUXIB8DV4kd5t9m40ZacPLbiEYLTWglpPYpOQtvqp_KVDYqQmTmIZwtMCLSbnokO9I1C2iZlwJpoiadgdz9Zo3qSEJ3ejr2DDtWUP9bMUAPwmqAxx6GKY2dmIZhZv5QTd3_KwqvbgsJGe1-Z0aQ6lXWluHsAM4avDD-wMcuP-y9LijxzLMiF7W5VJJVSwiLfmhvXuBzPdLgVvBVyZU9JWclK84PsZ-CA8C-4aOUICs0NrJQ" />
+                    <div class="p-lg">
+                        <time class="text-label-md text-on-surface-variant">February 28, 2024</time>
+                        <h3
+                            class="font-bold text-headline-md text-on-surface mt-xs mb-sm hover:text-primary cursor-pointer transition-colors">
+                            Visual Storytelling: Beyond the Logo</h3>
+                        <p class="text-label-lg text-on-surface-variant line-clamp-2">Why brand narrative is becoming
+                            the most important asset for modern tech startups.</p>
+                    </div>
+                </article>
+                <!-- Blog Post 3 -->
+                <article class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all">
+                    <img alt="Blog Post" class="w-full h-48 object-cover"
+                        data-alt="A macro shot of a high-resolution digital display showing vibrant abstract data points and glowing connections in indigo and cyan. The image is clean and crisp, representing digital precision and analytics. The atmosphere is professional, modern, and perfectly aligned with a light-mode airy digitalism aesthetic."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm_lQylNRmHAuxt3g-24_rqGcPwquOe7_llbog7TAWXpx_3O8t5NMSQNagr710LBowowoH1jBHF8a9-vzHihETi_gNNADufKQvM2Tk95IOtWX2sK4bUL24tNW1bzX35bPSkINX5op44dCDsVc16PyiW-u2WCt9lxPxoBXIvKCtWfayQRZ72-dOIc1JvocNymBxKdIAM1RBLIZD-24eFKAY01jQYUbrm95L4gpIX2SvlIU2kXu1sjUa_t6fnMUrwU9L8WJYu597880" />
+                    <div class="p-lg">
+                        <time class="text-label-md text-on-surface-variant">February 15, 2024</time>
+                        <h3
+                            class="font-bold text-headline-md text-on-surface mt-xs mb-sm hover:text-primary cursor-pointer transition-colors">
+                            SEO Trends for 2024: Search Revolution</h3>
+                        <p class="text-label-lg text-on-surface-variant line-clamp-2">Understanding the shift from
+                            keywords to semantic intent in the age of conversational search.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- Contact CTA Section -->
+    <section class="py-xl bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-margin">
+            <div class="bg-primary rounded-xl p-xl relative overflow-hidden">
+                <!-- Decorative Blur inside CTA -->
+                <div
+                    class="absolute -bottom-20 -right-20 w-96 h-96 bg-secondary-container/20 rounded-full blur-[100px]">
+                </div>
+                <div class="relative z-10 grid md:grid-cols-2 gap-xl items-center">
+                    <div>
+                        <h2 class="font-headline-xl text-headline-xl text-on-primary mb-md">Ready to Scale Your Brand?
+                        </h2>
+                        <p class="font-body-lg text-on-primary/80 mb-lg">Let's craft a digital strategy that doesn't
+                            just keep up, but leads. Book your free discovery session today.</p>
+                        <div class="flex items-center gap-md">
+                            <div class="bg-white/10 backdrop-blur-md p-md rounded-lg border border-white/20">
+                                <p class="text-on-primary font-bold">"VantageDigital transformed our vision into a
+                                    digital powerhouse."</p>
+                                <span class="text-on-primary/60 text-label-md">— John Doe, SkyGrid</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-lg rounded-xl shadow-2xl">
+                        <form class="space-y-md">
+                            <div class="grid grid-cols-2 gap-md">
+                                <div class="space-y-xs">
+                                    <label class="text-label-md text-on-surface-variant">First Name</label>
+                                    <input
+                                        class="w-full bg-surface-container-low border-none rounded-lg p-sm focus:ring-2 focus:ring-primary focus:bg-white transition-all"
+                                        type="text" />
+                                </div>
+                                <div class="space-y-xs">
+                                    <label class="text-label-md text-on-surface-variant">Last Name</label>
+                                    <input
+                                        class="w-full bg-surface-container-low border-none rounded-lg p-sm focus:ring-2 focus:ring-primary focus:bg-white transition-all"
+                                        type="text" />
+                                </div>
+                            </div>
+                            <div class="space-y-xs">
+                                <label class="text-label-md text-on-surface-variant">Business Email</label>
+                                <input
+                                    class="w-full bg-surface-container-low border-none rounded-lg p-sm focus:ring-2 focus:ring-primary focus:bg-white transition-all"
+                                    type="email" />
+                            </div>
+                            <div class="space-y-xs">
+                                <label class="text-label-md text-on-surface-variant">Project Goal</label>
+                                <select
+                                    class="w-full bg-surface-container-low border-none rounded-lg p-sm focus:ring-2 focus:ring-primary focus:bg-white transition-all">
+                                    <option>SEO Strategy</option>
+                                    <option>Brand Identity</option>
+                                    <option>Web Development</option>
+                                    <option>Social Media</option>
+                                </select>
+                            </div>
+                            <button
+                                class="w-full bg-primary text-on-primary py-md rounded-lg font-bold hover:bg-on-primary-fixed-variant transition-all">Get
+                                Started Now</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-surface w-full py-xl bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-margin flex flex-col md:flex-row justify-between items-center gap-md">
+            <div class="flex flex-col items-center md:items-start gap-sm">
+                <span class="font-headline-md text-headline-md font-bold text-primary">VantageDigital</span>
+                <p class="text-on-surface-variant text-label-lg max-w-[300px] text-center md:text-left">Architecting the
+                    future of digital brands with precision and passion.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-lg">
+                <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary-container transition-colors"
+                    href="#">Privacy Policy</a>
+                <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary-container transition-colors"
+                    href="#">Terms of Service</a>
+                <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary-container transition-colors"
+                    href="#">Careers</a>
+                <a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary-container transition-colors"
+                    href="#">Contact</a>
+            </div>
+            <div class="flex flex-col items-center md:items-end gap-sm">
+                <div class="flex gap-md">
+                    <a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined text-[20px]">share</span>
+                    </a>
+                    <a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined text-[20px]">mail</span>
+                    </a>
+                </div>
+                <p class="font-label-lg text-label-lg text-on-surface-variant">© 2024 VantageDigital Agency. All rights
+                    reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
